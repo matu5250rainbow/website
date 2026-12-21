@@ -23,6 +23,6 @@ HTML / CSS / JavaScript だけで作った1ページのキャリア紹介サイ�
 
 ## 妻のサイト（`chanman/`）
 - `chanman/index.html` … 妻のプロフィールページ（○○ や「山田 花子」などのサンプル文を書き換え）
-- デザインは共通の `style.css` を使い、`data-theme="blossom"`（ダスティローズ）を適用
+- デザインは共通の `style.css` を使い、`data-theme="nordic"`（北欧風）を適用
 - 写真は `chanman/images/` に置いて `img` の `src` を変更
 - 公開URL: `https://<ユーザー名>.github.io/website/chanman/`

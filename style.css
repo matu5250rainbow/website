@@ -169,6 +169,16 @@ a:hover { text-decoration: underline; }
   --hero-bg: linear-gradient(135deg, #c98a9b 0%, #e8c3b9 100%);
   --btn-bg: #ffffff; --btn-text: #8e4a5e; --heading: #8e4a5e; --on-accent: #ffffff;
 }
+/* 7. Nordic：オフホワイト × くすみブルー × リネン（北欧風） */
+[data-theme="nordic"] {
+  --main: #3e5566; --accent: #5f8196; --text: #33383c; --muted: #80868b;
+  --bg: #fbfaf7; --bg-alt: #f1eee8; --surface: #ffffff; --border: #e4dfd6;
+  --header-bg: rgba(251,250,247,.92);
+  --hero-bg: linear-gradient(135deg, #dde6ea 0%, #eef0ea 55%, #efe7db 100%);
+  --hero-text: #33383c;
+  --btn-bg: #3e5566; --btn-text: #ffffff; --heading: #3e5566; --on-accent: #ffffff;
+}
+[data-theme="nordic"] .hero h1 { color: #2c3e4a; }
 [data-theme="midnight"] .works-grid .card:hover,
 [data-theme="carbon"] .works-grid .card:hover,
 [data-theme="graphite"] .works-grid .card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.5); }
