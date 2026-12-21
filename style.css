@@ -161,6 +161,14 @@ a:hover { text-decoration: underline; }
   --bg: #ffffff; --bg-alt: #f1f6f3; --surface: #ffffff; --border: #dde8e2;
   --hero-bg: linear-gradient(135deg, #163a2c, #2f8f6a);
 }
+/* 6. Blossom：ダスティローズ × ベージュ（やわらかく上品） */
+[data-theme="blossom"] {
+  --main: #8e4a5e; --accent: #b5677d; --text: #3d3236; --muted: #8a7a7f;
+  --bg: #fffaf8; --bg-alt: #f8eeec; --surface: #ffffff; --border: #ecdcd9;
+  --header-bg: rgba(255,250,248,.92);
+  --hero-bg: linear-gradient(135deg, #c98a9b 0%, #e8c3b9 100%);
+  --btn-bg: #ffffff; --btn-text: #8e4a5e; --heading: #8e4a5e; --on-accent: #ffffff;
+}
 [data-theme="midnight"] .works-grid .card:hover,
 [data-theme="carbon"] .works-grid .card:hover,
 [data-theme="graphite"] .works-grid .card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.5); }

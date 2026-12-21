@@ -20,3 +20,9 @@ HTML / CSS / JavaScript だけで作った1ページのキャリア紹介サイ�
    ```
 3. リポジトリの **Settings → Pages** を開き、Source を「Deploy from a branch」、Branch を `main` / `/ (root)` にして Save
 4. 1〜2分後に `https://<ユーザー名>.github.io/website/` で公開されます
+
+## 妻のサイト（`wife/`）
+- `wife/index.html` … 妻のプロフィールページ（○○ や「山田 花子」などのサンプル文を書き換え）
+- デザインは共通の `style.css` を使い、`data-theme="blossom"`（ダスティローズ）を適用
+- 写真は `wife/images/` に置いて `img` の `src` を変更
+- 公開URL: `https://<ユーザー名>.github.io/website/wife/`
